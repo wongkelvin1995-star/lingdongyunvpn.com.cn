@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Clash机场推荐上手路线图：Clash、Clash小猫咪、Mihomo 与 V2rayN机场推荐，订阅到手第一周这样配｜灵动云官网</title>
+<meta name="description" content="Clash机场推荐之后怎么用？本文按七天安排：分清 Clash、Clash小猫咪与 Mihomo，导入 Clash机场订阅，理解规则模式、代理组、TUN 与 DNS，并说明什么时候 V2rayN 更合适。">
+<meta name="keywords" content="Clash,Clash机场,Clash机场推荐,Clash小猫咪,V2rayN机场推荐,灵动云Clash订阅">
+<link rel="canonical" href="https://lingdongyunvpn.com.cn/articles/clash-jichang-diyizhou.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="灵动云">
+<meta property="og:title" content="Clash机场推荐上手路线图：Clash、Clash小猫咪、Mihomo 与 V2rayN机场推荐，订阅到手第一周这样配">
+<meta property="og:url" content="https://lingdongyunvpn.com.cn/articles/clash-jichang-diyizhou.html">
+<meta property="og:image" content="https://lingdongyunvpn.com.cn/assets/img/og-cover.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/logo-icon-192.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Clash机场推荐上手路线图：Clash、Clash小猫咪、Mihomo 与 V2rayN机场推荐，订阅到手第一周这样配","description":"Clash机场推荐之后怎么用？本文按七天安排：分清 Clash、Clash小猫咪与 Mihomo，导入 Clash机场订阅，理解规则模式、代理组、TUN 与 DNS，并说明什么时候 V2rayN 更合适。","inLanguage":"zh-CN","datePublished":"2026-12-30","dateModified":"2026-12-30","author":{"@type":"Organization","name":"灵动云"},"publisher":{"@type":"Organization","name":"灵动云","logo":{"@type":"ImageObject","url":"https://lingdongyunvpn.com.cn/assets/img/logo-icon-512.png"}},"mainEntityOfPage":"https://lingdongyunvpn.com.cn/articles/clash-jichang-diyizhou.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"灵动云官网","item":"https://lingdongyunvpn.com.cn/"},{"@type":"ListItem","position":2,"name":"阅读专栏","item":"https://lingdongyunvpn.com.cn/articles/"},{"@type":"ListItem","position":3,"name":"Clash 第一周路线图"}]}]}
+</script>
+</head>
+<body class="page">
+<div class="progress" aria-hidden="true"><i class="progress__bar"></i></div>
+<header class="hd hd--solid">
+  <a class="brand" href="/" aria-label="灵动云官网首页">
+    <img class="brand__logo" src="/assets/img/logo-icon-128.png" width="38" height="38" alt="灵动云 LOGO">
+    <span class="brand__name">灵动云<small>LINGCLOUD</small></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="主导航">
+    <a href="/features/">品牌优势</a>
+    <a href="/pricing/">套餐价格</a>
+    <a href="/network/">线路</a>
+    <a href="/clients/">客户端</a>
+    <a href="/tutorials/">开通教程</a>
+    <a href="/security/">安全</a>
+    <a href="/scenarios/">场景</a>
+    <a href="/articles/" class="is-now" aria-current="page">阅读</a>
+    <a href="/faq/">FAQ</a>
+  </nav>
+  <a class="btn btn--sm btn--aurora" href="https://varnexa.lingdongaff.com/#/?code=cRtb57aR" target="_blank" rel="noopener sponsored">注册</a>
+  <button class="hd__menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="打开菜单"><i></i></button>
+</header>
+
+<main class="post wrap">
+  <nav class="crumb" aria-label="面包屑"><a href="/">灵动云官网</a><span>/</span><a href="/articles/">阅读专栏</a><span>/</span><span>Clash 第一周路线图</span></nav>
+  <header>
+    <p class="post__kicker">READ 04 · 桌面客户端</p>
+    <h1>Clash机场推荐上手路线图：Clash、Clash小猫咪、Mihomo 与 V2rayN机场推荐，订阅到手第一周这样配</h1>
+    <p class="post__meta">灵动云阅读专栏 · 2026 年 12 月 30 日 · 约 8 分钟读完</p>
+    <p class="post__lede">拿到订阅链接只是开始。很多人装好 Clash 之后，一直停留在“能用但不知道自己在用什么”的状态。这篇把第一周拆成七天，每天只弄懂一件事，一周之后你会清楚每个开关的作用。</p>
+  </header>
+
+  <aside class="toc" aria-label="本文目录">
+    <b>本文目录</b>
+    <ol>
+      <li><a href="#d0">先分清几个名字</a></li>
+      <li><a href="#d1">第 1 天：安装并导入订阅</a></li>
+      <li><a href="#d2">第 2 天：三种模式</a></li>
+      <li><a href="#d3">第 3 天：代理组</a></li>
+      <li><a href="#d4">第 4 天：系统代理与 TUN</a></li>
+      <li><a href="#d5">第 5 天：DNS</a></li>
+      <li><a href="#d6">第 6 天：V2rayN 何时更合适</a></li>
+      <li><a href="#d7">第 7 天：日常维护与排错</a></li>
+    </ol>
+  </aside>
+
+  <article class="prose">
+    <h2 id="d0">先分清几个名字</h2>
+    <ul>
+      <li><strong>Clash</strong>：最初是一个代理内核的名字，负责按规则转发流量。原版内核已停止维护。</li>
+      <li><strong>Mihomo</strong>：原名 Clash Meta，是目前仍在活跃更新的内核，兼容 Clash 配置格式并支持更多协议。</li>
+      <li><strong>Clash小猫咪</strong>：用户对 Clash 系图形客户端的昵称，来自它们的猫形图标。现在常用的是 Clash Verge Rev 等基于 Mihomo 的客户端。</li>
+      <li><strong>Clash机场</strong>：指提供 Clash 格式订阅的服务。所谓 Clash机场推荐，本质上是在推荐“订阅”，而不是软件本身。</li>
+    </ul>
+    <p>一句话：<strong>客户端是壳，内核是引擎，订阅是油。</strong>三者来自不同的地方。</p>
+
+    <h2 id="d1">第 1 天：安装并导入订阅</h2>
+    <ol>
+      <li>从项目官方发布页下载 Clash Verge Rev，按系统选择对应安装包。</li>
+      <li>登录灵动云控制台，复制订阅链接。</li>
+      <li>打开客户端的“订阅”或“配置”页，粘贴链接并导入。</li>
+      <li>导入后点一次“更新”，确认节点列表出现。</li>
+      <li>打开“系统代理”开关，访问一个海外网站验证。</li>
+    </ol>
+    <p>今天到此为止。不要急着改任何设置。</p>
+
+    <h2 id="d2">第 2 天：三种模式</h2>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>模式</th><th>行为</th><th>什么时候用</th></tr></thead>
+        <tbody>
+          <tr><td><strong>规则</strong></td><td>按规则判断：国内直连，其余走代理</td><td>日常默认</td></tr>
+          <tr><td><strong>全局</strong></td><td>所有流量都走代理</td><td>临时排查问题</td></tr>
+          <tr><td><strong>直连</strong></td><td>所有流量都不走代理</td><td>暂时停用</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>长期开全局模式是最常见的浪费：国内视频和下载也会消耗套餐流量，而且会变慢。</p>
+
+    <h2 id="d3">第 3 天：代理组</h2>
+    <p>节点列表上方的分组叫代理组，常见三种类型：</p>
+    <ul>
+      <li><strong>手动选择（select）</strong>：你点哪个用哪个。</li>
+      <li><strong>自动选择（url-test）</strong>：定时测延迟，自动用最低的那个。</li>
+      <li><strong>故障转移（fallback）</strong>：按顺序使用，当前节点不可用才切换到下一个。</li>
+    </ul>
+    <p>不想操心就用自动选择；需要固定地区（例如某个服务要求特定地区）就手动选择。</p>
+
+    <h2 id="d4">第 4 天：系统代理与 TUN</h2>
+    <p><strong>系统代理</strong>只对“愿意遵守系统代理设置”的程序生效，浏览器基本都遵守，但很多命令行工具、游戏和部分桌面应用不遵守。</p>
+    <p><strong>TUN 模式</strong>会创建一块虚拟网卡，从系统层面接管全部流量，上述不遵守的程序也会被纳入规则。代价是需要管理员权限，偶尔与其他网络软件冲突。</p>
+    <p class="tip">建议：平时只开系统代理；发现某个程序“浏览器能通它不通”时，再打开 TUN。</p>
+
+    <h2 id="d5">第 5 天：DNS</h2>
+    <p>DNS 负责把域名翻译成 IP。如果域名查询走的是本地运营商，就可能出现解析结果不正确，或者查询记录外泄的情况。Clash 系客户端常见两种处理方式：</p>
+    <ul>
+      <li><strong>fake-ip</strong>：先返回一个占位地址，真正的解析交给代理端完成。速度快，是多数订阅的默认设置。</li>
+      <li><strong>redir-host</strong>：先在本地解析出真实地址再转发。兼容性好一些，速度稍慢。</li>
+    </ul>
+    <p>订阅自带的 DNS 配置通常已经可用，第一周不建议自行修改。知道它是什么、出问题时知道该看这里，就足够了。</p>
+
+    <h2 id="d6">第 6 天：V2rayN 何时更合适</h2>
+    <p>V2rayN 是 Windows 上另一款常用客户端，可搭配 Xray 或 sing-box 内核。很多人搜 V2rayN机场推荐，其实同一条订阅两边都能用，区别在使用习惯：</p>
+    <div class="tbl">
+      <table>
+        <thead><tr><th></th><th>Clash 系客户端</th><th>V2rayN</th></tr></thead>
+        <tbody>
+          <tr><td><strong>分流规则</strong></td><td>随订阅下发，开箱即用</td><td>在路由设置里选择预设，如“绕过大陆”</td></tr>
+          <tr><td><strong>界面</strong></td><td>图形化，代理组一目了然</td><td>列表式，更轻量</td></tr>
+          <tr><td><strong>适合</strong></td><td>想省心、多设备统一</td><td>习惯手动选节点、电脑配置较低</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="d7">第 7 天：日常维护与排错</h2>
+    <ul>
+      <li>每隔几天更新一次订阅，或直接开启自动更新。</li>
+      <li>订阅链接不要分享给别人，怀疑泄露就在控制台重置。</li>
+      <li>换电脑前，先把旧电脑上的配置删除。</li>
+    </ul>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>现象</th><th>先检查</th></tr></thead>
+        <tbody>
+          <tr><td>订阅更新失败</td><td>关闭系统代理后再更新一次；确认链接复制完整。</td></tr>
+          <tr><td>节点全部超时</td><td>先确认本地网络正常；更新订阅；检查电脑时间是否准确。</td></tr>
+          <tr><td>浏览器能用，某个软件不行</td><td>该软件不遵守系统代理，打开 TUN 模式。</td></tr>
+          <tr><td>国内网站变慢</td><td>是否误开了全局模式。</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>各设备的客户端与导入方式汇总，见首页<a href="/clients/">平台客户端生态</a>。手机端另见<a href="/articles/xiaohuojian-shadowrocket-qingdan.html">小火箭与 Shadowrocket 设置清单</a>。</p>
+  </article>
+
+  <aside class="post__cta">
+    <h2>先有一条订阅，路线图才用得上</h2>
+    <p>灵动云的订阅可同时导入 Clash 系客户端、Shadowrocket 与 V2rayN。</p>
+    <div class="hero__cta"><a class="btn btn--light" href="https://varnexa.lingdongaff.com/#/?code=cRtb57aR" target="_blank" rel="noopener sponsored">注册灵动云</a><a class="btn btn--aurora" href="/pricing/">查看全部套餐</a></div>
+  </aside>
+
+  <nav class="post__more" aria-label="继续阅读">
+    <h2>继续阅读</h2>
+    <ul>
+      <li><a href="/articles/xiaohuojian-shadowrocket-qingdan.html">小火箭机场推荐与 Shadowrocket 设置清单：通勤、出差、换机三种场景下的移动端网络加速器用法</a></li>
+      <li><a href="/articles/kexue-shangwang-mingci-ditu.html">科学上网工具名词地图：VPN推荐、VPN机场、梯子推荐、魔法梯子、魔法上网与网络加速器，一次分清再选</a></li>
+      <li><a href="/articles/jichang-tuijian-zicha-biao.html">机场推荐2026到机场推荐2027怎么选：10 项机场测评自查表，比机场排行榜更靠得住</a></li>
+    </ul>
+  </nav>
+</main>
+
+<footer class="legal">
+  <div class="wrap legal__row">
+    <span>© 2026 灵动云 · lingdongyunvpn.com.cn</span>
+    <nav aria-label="站点信息"><a href="/about/">关于灵动云</a><a href="/privacy.html" data-legal="privacy">隐私政策</a><a href="/terms.html" data-legal="terms">服务条款</a></nav>
+  </div>
+  <p class="wrap legal__note">请在遵守所在国家和地区法律法规的前提下使用本服务。</p>
+</footer>
+<dialog class="sheet" id="legal" aria-labelledby="legal-title">
+  <div class="sheet__box">
+    <div class="sheet__head"><h2 class="sheet__title" id="legal-title">法律信息</h2><button class="sheet__close" type="button" data-close aria-label="关闭">×</button></div>
+    <div class="sheet__body legal-doc"></div>
+    <div class="sheet__foot"><a class="sheet__full" href="/privacy.html">在独立页面中打开全文</a></div>
+  </div>
+</dialog>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>
