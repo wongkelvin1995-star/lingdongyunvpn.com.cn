@@ -1,0 +1,7 @@
+# Cloudflare Pages 响应头配置
+# 只让正式域名 lingdongyunvpn.com.cn 被搜索引擎收录；pages.dev 默认域名和预览部署一律不索引。
+https://lingdongyunvpn-com-cn.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.lingdongyunvpn-com-cn.pages.dev/*
+  X-Robots-Tag: noindex
